@@ -20,9 +20,9 @@
 
 ## 相关文件
 
-- `model-registry.md`：工具 / 模型登记表（30 条：6 个本地工具 + 24 个类别/官方来源示例，非评测、非推荐）。
-- `../prompts/`：30 份可复制到任意合规 AI 工具的中英提示词模板。
-- `../guides/`：40 篇双语投研方法指南。
+- `model-registry.md`：工具 / 模型登记表（36 条：6 个本地工具 + 30 个类别/官方来源示例，非评测、非推荐）。
+- `../prompts/`：50 份可复制到任意合规 AI 工具的中英提示词模板（41—60 号指南对应 31—50 号模板）。
+- `../guides/`：60 篇双语投研方法指南。
 - `../workflows/ai-investment-research-loop.md`：T1 → T2 → T3 的研究闭环工作流。
 - `../method/principles-and-boundaries.md`：方法原则与风险边界。
 - `../method/evaluation-rubric.md`：工具与内容评测标准。

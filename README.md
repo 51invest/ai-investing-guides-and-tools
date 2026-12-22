@@ -1,13 +1,13 @@
 # 51invest · AI 投资指南与工具内容源
 
-> 目标 GitHub 仓库：`51invest/ai-investing-guides-and-tools`（尚未创建远端、未 push）。本地目录与 `site-core` 同级，2026-12-22 本地目录拆分生成。
+> 对应 GitHub 仓库：`51invest/ai-investing-guides-and-tools`。本地目录与 `site-core` 同级。
 > 许可证：CC BY 4.0（可免费商用，必须署名来源 51Invest 并注明修改）；第三方图片与数据遵循各仓台账登记的原始许可。本仓已公开。
 
-本仓承载 AI 投资工具站 `ai.51invest.com` 的内容源。当前已完成：6 个已上线本地工具（T1—T6）的登记、30 份中英提示词模板、40 篇中英双语指南、1 条研究闭环工作流、2 份方法/评测文档、1 份 30 条工具/模型登记表；均已同步到 `site-ai`（105 HTML，含模板库与指南栏目）。
+本仓承载 AI 投资工具站 `ai.51invest.com` 的内容源。当前已完成：6 个已上线本地工具（T1—T6）、1 个模板库页面（T7）、50 份中英提示词模板、60 篇中英双语指南、1 条研究闭环工作流、2 份方法/评测文档、1 份 36 条工具/模型登记表；均已同步到 `site-ai`（含模板库与指南栏目）。
 
-- `guides/`（40 篇双语指南 + README）— 覆盖研究流程、来源核验、工具与隐私、行为与偏差、投研数据解读、组合复盘等；`01`—`40` 见 `guides/README.md`。
-- `prompts/`（30 份中英提示词模板 + README）— `01`—`06` 对应 T1—T6 工具，`07`—`30` 覆盖宏观、财报、年报、估值、ETF、债券、情景、风险、行为与审计等任务；由模板库页面 `/tools/templates/` 读取。
-- `tools/`（工具/模型登记 + README）— `01`—`06` 六个本地工具登记，`model-registry.md` 类别级登记 30 条（6 个本地工具 + 24 个通用/表格/本地/官方来源类别示例，非评测、非推荐）。
+- `guides/`（60 篇双语指南 + README）— 覆盖研究流程、来源核验、工具与隐私、行为与偏差、投研数据解读、组合复盘等；`01`—`60` 见 `guides/README.md`。
+- `prompts/`（50 份中英提示词模板 + README）— `01`—`06` 对应 T1—T6 工具，`07`—`50` 覆盖宏观、财报、年报、估值、ETF、债券、情景、风险、行为、核验与智能体工作流等任务，41—60 号指南与 31—50 号模板一一配对；由模板库页面 `/tools/templates/` 读取。
+- `tools/`（工具/模型登记 + README）— `01`—`06` 六个本地工具登记，`model-registry.md` 类别级登记 36 条（6 个本地工具 + 30 个通用/表格/本地/官方来源类别示例，非评测、非推荐）。
 - `workflows/`（投资场景工作流）— `ai-investment-research-loop.md`。
 - `method/`（方法、评测与风险边界）— `principles-and-boundaries.md`、`evaluation-rubric.md`。
 - 不放入：API Key、用户数据、UI/核心代码、未经核验的收益承诺、编造的评测或价格。
@@ -15,10 +15,10 @@
 
 本仓内容由本地 `site-core` 的 `npm run sync:content` 汇总读取；AI 站页面文案与工具逻辑位于 `site-core/src/modules/ai/`，本仓保存可复用的 Markdown 模板、指南、登记与评测标准。
 
-## 当前内容清单（共约 84 份 Markdown，含各目录 README）
+## 当前内容清单（共约 110 份 Markdown，含各目录 README）
 
-- `guides/`：`README.md` + `01`—`40` 共 40 篇双语指南
-- `prompts/`：`README.md` + `01`—`30` 共 30 份双语模板
+- `guides/`：`README.md` + `01`—`60` 共 60 篇双语指南
+- `prompts/`：`README.md` + `01`—`50` 共 50 份双语模板
 - `tools/`：`README.md`、`01`—`06` 本地工具登记、`model-registry.md`
 - `workflows/ai-investment-research-loop.md`
 - `method/principles-and-boundaries.md`、`method/evaluation-rubric.md`
