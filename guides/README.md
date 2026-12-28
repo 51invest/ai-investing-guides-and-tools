@@ -1,6 +1,6 @@
 # AI 投研指南 · 60 篇（双语）
 
-> 本目录保存 `ai.51invest.com/guides/` 的 Markdown 真源。每篇包含简单 frontmatter（`slug`、`category`、`order`、`updated`、`titleZh`、`titleEn`、`summaryZh`、`summaryEn`、`tools`）与 `## 中文` / `## English` 两段正文。`site-core` 的 `scripts/build-ai-guides.mjs` 在构建前读取本目录并生成页面（`npm run build:ai` 自动执行）。
+> 本目录保存 `ai.51invest.com/guides/` 的 Markdown 真源。每篇包含简单 frontmatter（`slug`、`category`、`order`、`updated`、`titleZh`、`titleEn`、`summaryZh`、`summaryEn`、`tools`）与 `## 中文` / `## English` 两段正文。`core` 的 `scripts/build-ai-guides.mjs` 在构建前读取本目录并生成页面（`npm run build:ai` 自动执行）。
 
 ## 分类与目录
 
@@ -78,6 +78,6 @@
 
 ## 维护约定
 
-- 新增或修改指南时，同步更新对应编号模板与 `site-core/src/modules/ai/guides.generated.ts`（由构建脚本生成，不手改）。
+- 新增或修改指南时，同步更新对应编号模板与 `core/src/modules/ai/guides.generated.ts`（由构建脚本生成，不手改）。
 - 指南为 AI-only 编写与校核，不冒充人工签字或外部同行评议；不提供买卖建议、目标价或收益承诺。
 - 引用数字与链接必须回到原始来源核对，教学案例与假设应明确标注。

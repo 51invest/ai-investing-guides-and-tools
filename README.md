@@ -1,6 +1,6 @@
 # 51invest · AI 投资指南与工具内容源
 
-> 对应 GitHub 仓库：`51invest/ai-investing-guides-and-tools`。本地目录与 `site-core` 同级。
+> 对应 GitHub 仓库：`51invest/ai-investing-guides-and-tools`。本地目录为工作区 `content/ai-investing-guides-and-tools/`（2026-12-28 起；核心/UI 仓在 `core/`）。
 > 许可证：CC BY 4.0（可免费商用，必须署名来源 51Invest 并注明修改）；第三方图片与数据遵循各仓台账登记的原始许可。本仓已公开。
 
 本仓承载 AI 投资工具站 `ai.51invest.com` 的内容源。当前已完成：6 个已上线本地工具（T1—T6）、1 个模板库页面（T7）、50 份中英提示词模板、60 篇中英双语指南、1 条研究闭环工作流、2 份方法/评测文档、1 份 36 条工具/模型登记表；均已同步到 `site-ai`（含模板库与指南栏目）。
@@ -13,7 +13,7 @@
 - 不放入：API Key、用户数据、UI/核心代码、未经核验的收益承诺、编造的评测或价格。
 - 关联部署仓：`51invest/ai`（暂名）
 
-本仓内容由本地 `site-core` 的 `npm run sync:content` 汇总读取；AI 站页面文案与工具逻辑位于 `site-core/src/modules/ai/`，本仓保存可复用的 Markdown 模板、指南、登记与评测标准。
+本仓内容由本地 `core` 的 `npm run sync:content` 汇总读取；AI 站页面文案与工具逻辑位于 `core/src/modules/ai/`，本仓保存可复用的 Markdown 模板、指南、登记与评测标准。
 
 ## 当前内容清单（共约 110 份 Markdown，含各目录 README）
 

@@ -1,6 +1,6 @@
 # AI 工具与内容评测标准（本地自评）
 
-> 本文件记录 `site-core` 在本地构建与浏览器回归中实际检查的维度与结果口径。它是 AI 辅助自评（AI-only），不代表外部同行评议或人工签字；后续内容扩充时必须继续逐项复测并记录证据。
+> 本文件记录 `core` 在本地构建与浏览器回归中实际检查的维度与结果口径。它是 AI 辅助自评（AI-only），不代表外部同行评议或人工签字；后续内容扩充时必须继续逐项复测并记录证据。
 
 ## 工具评测维度
 
@@ -24,16 +24,16 @@
 
 ## 当前本地证据位置
 
-- `site-core/.preview/new-sites-test.json`：图表与 AI 站浏览器回归结果（含 T1—T3）。
-- `site-core/.preview/architecture-audit.json`：架构与边界审计结果。
-- `site-core/.preview/tokens-audit.json`：设计 token 使用审计结果。
-- `site-core/.preview/phase1-link-audit.json`：九站本地预览链接与资源审计结果。
-- `site-core/docs/phase1-acceptance-2026-12.md` 与 `site-core/docs/phase1-status-2026-12-22.md`：Phase 1 验收与进度记录。
+- `core/.preview/new-sites-test.json`：图表与 AI 站浏览器回归结果（含 T1—T3）。
+- `core/.preview/architecture-audit.json`：架构与边界审计结果。
+- `core/.preview/tokens-audit.json`：设计 token 使用审计结果。
+- `core/.preview/phase1-link-audit.json`：九站本地预览链接与资源审计结果。
+- `core/docs/phase1-acceptance-2026-12.md` 与 `core/docs/phase1-status-2026-12-22.md`：Phase 1 验收与进度记录。
 
 ## 更新要求
 
 每次新增或修改 AI 工具/模板/方法内容，必须同步：
 1. 本文件中的评测维度（若有新增交互或导出格式）；
 2. `tools/` 对应工具登记与 `tools/README.md` 状态表；
-3. `site-core` 页面、sitemap、`i18n.ts`、AI 站工具列表与 `test-new-sites.mjs`；
+3. `core` 页面、sitemap、`i18n.ts`、AI 站工具列表与 `test-new-sites.mjs`；
 4. `HANDOFF-NEXT-AI.md` 与 Phase 1 状态/验收文档。
