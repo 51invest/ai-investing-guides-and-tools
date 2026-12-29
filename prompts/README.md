@@ -2,7 +2,7 @@
 
 > 本目录提供可复制到任意合规 AI 工具的中文/英文提示词模板。模板只规定任务结构、证据要求和输出格式，不承诺结果正确，也不构成投资建议。
 
-当前共 **52 份双语模板**（`01`—`52`）。`core` 的 `npm run sync:ai-templates`（构建前自动执行）会读取本目录并生成模板库页面数据；`01`—`06` 对应本地工具 T1—T6，`07`—`50` 为任务模板，`51`—`52` 为新增的数据源合规与回测稳健性复核模板（不与指南编号一一对应），均由模板库页面 `/tools/templates/` 展示。
+当前共 **54 份双语模板**（`01`—`54`）。`core` 的 `npm run sync:ai-templates`（构建前自动执行）会读取本目录并生成模板库页面数据；`01`—`06` 对应本地工具 T1—T6，`07`—`50` 为任务模板，`51`—`54` 为新增的数据源合规、回测稳健性、SEC 原文核对与 DCF 假设复核模板（不与指南编号一一对应），均由模板库页面 `/tools/templates/` 展示。
 
 ## 编号索引
 
@@ -60,6 +60,8 @@
 | 50 | 研究更新与作废规则表（Research Update and Retirement Rules） | `50-research-update-rerun-retirement.md` |
 | 51 | 数据源合规检查表（Data Source Compliance Checklist） | `51-data-source-compliance-checklist.md` |
 | 52 | 回测稳健性复核表（Backtest Robustness Review） | `52-backtest-robustness-review.md` |
+| 53 | SEC 原文核对表（SEC Filing Original-Text Verification Checklist） | `53-sec-filing-verification-checklist.md` |
+| 54 | DCF 假设与敏感性复核表（DCF Assumptions and Sensitivity Review） | `54-dcf-assumptions-sensitivity-review.md` |
 
 ## 使用顺序
 
@@ -73,4 +75,4 @@
 - 明确要求区分“事实 / 推算 / 假设 / 观点”，每个数字注明来源、单位/币种、报告期。
 - 明确要求列出至少一条反例或证伪条件，禁止目标价、买卖建议、收益承诺。
 - 任何工具生成的文本都需要人工打开原始来源核对；不要输入账户、持仓明细、客户或未公开资料。
-- 41—60 号指南与 31—50 号模板一一对应；51—52 为新增独立模板；所有模板只生成结构化提问，不代替研究与核验。
+- 41—60 号指南与 31—50 号模板一一对应；51—54 为新增独立模板；所有模板只生成结构化提问，不代替研究与核验。
