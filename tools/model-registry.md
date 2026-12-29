@@ -1,6 +1,6 @@
-# 工具 / 模型登记表（36 条）
+# 工具 / 模型登记表（52 条）
 
-> 用途：给 `ai.51invest.com` 的工具选择向导与读者提供一份**类别级登记**，说明每类工具的适用任务、隐私提示与官方入口。**本表不是产品评测、报价或推荐**，不按品牌排序，不包含联盟链接；产品功能、价格与数据条款以官方页面为准。AI-only 整理，最后核对入口日期：2026-12-22。许可证最终确认仍由权利人完成；如官方入口或条款变化，保留更新或下架条目。
+> 用途：给 `ai.51invest.com` 的工具选择向导与读者提供一份**类别级登记**，说明每类工具的适用任务、隐私提示与官方入口。**本表不是产品评测、报价或推荐**，不按品牌排序，不包含联盟链接；产品功能、价格与数据条款以官方页面为准。AI-only 整理，最后核对入口日期：2026-12-29（v2 新增开源参考项目组 E31—E46）。许可证最终确认仍由权利人完成；如官方入口或条款变化，保留更新或下架条目。
 
 ## A. 本地工具（6 条）
 
@@ -58,8 +58,31 @@
 | E29 | 巨潮资讯 CNINFO | 官方披露 | A 股公告、年报与招股文件 | 核对公告日期与版本 | http://www.cninfo.com.cn/ |
 | E30 | 中国货币网 / 全国银行间同业拆借中心 | 官方数据 | 人民币汇率、利率与债券信息 | 核对发布时点与口径 | https://www.chinamoney.com.cn/ |
 
+## E. 开源参考项目与工具库（16 条）
+
+> 用于调研与借鉴方法、界面、数据管线或教学素材；**不在本站部署其代码**。AGPL-3.0、source-available 与 Commons Clause 项目只借鉴公开方法/设计思想，不复制或改写其代码；所有项目的许可证与第三方数据条款以官方仓库最新 LICENSE 与 README 为准。
+
+| ID | 名称（官方项目） | 类型 / 可借鉴点 | 许可与复用边界 | 官方入口 |
+| --- | --- | --- | --- | --- |
+| E31 | OpenBB | 开源投研数据平台；连接器抽象、统一数据模型、研究界面与扩展机制 | Apache-2.0（以仓库 LICENSE 为准）；自身不提供交易所行情，数据源需逐项核对许可 | https://github.com/OpenBB-finance/OpenBB |
+| E32 | Fincept Terminal | C++/Qt 桌面金融终端；DCF、债券/衍生品、组合风险、SEC 文件与宏观指标的功能拆解 | AGPL-3.0（自由版）；商业/咨询/SaaS 使用需另核商业许可，不拷代码、不沿用品牌 | https://github.com/Fincept-Corporation/FinceptTerminal |
+| E33 | QuantDinger | 自托管 AI 交易 OS；Factor Lab、walk-forward、PBO/Deflated Sharpe、证据冻结与回测防过拟合思路 | 仓库根标 Apache-2.0；前端/企业功能另有 source-available 条款（以仓库为准）；不接实盘、不拷代码 | https://github.com/OpenByteInc/QuantDinger |
+| E34 | Ghostfolio | 开源财富/组合追踪；资产配置、持仓归因、隐私边界与自托管架构参考 | AGPL-3.0；只借鉴功能与信息架构，不复制代码 | https://github.com/ghostfolio/ghostfolio |
+| E35 | edgartools | Python SEC EDGAR 工具箱；10-K/10-Q/8-K、XBRL companyfacts、申报列表与实体解析 | MIT；遵循 SEC 公平访问（声明 UA、≤10 req/s、无 CORS 需服务端取数） | https://github.com/dgunning/edgartools |
+| E36 | FinanceDatabase | 开源证券/ETF/基金/指数/货币等基础目录；代码—名称—交易所—行业映射与筛选 | MIT；目录元数据不替代实时行情与原始披露 | https://github.com/JerBouma/FinanceDatabase |
+| E37 | QuantStats | Python 投资组合业绩与风险报告；收益/回撤/Sharpe/Sortino/滚动指标与 HTML 报告 | Apache-2.0；浏览器端指标实现可参考其定义，仍须自行复算校验 | https://github.com/ranaroussi/quantstats |
+| E38 | PyPortfolioOpt | Python 组合优化；均值—方差、Black-Litterman、协方差收缩、有效前沿与约束 | MIT；教学演示需注明假设与估计误差，不输出个股买卖建议 | https://github.com/robertmartin8/PyPortfolioOpt |
+| E39 | Riskfolio-Lib | Python 组合优化与风险度量库；CVaR、CDaR、HRP/HERC、风险预算与约束 | BSD-3-Clause；算法说明可借鉴，作为教学 LAB 参考而非收益承诺 | https://github.com/dcajasn/Riskfolio-Lib |
+| E40 | skfolio | scikit-learn 风格组合优化；交叉验证、风险度量、约束与管线化建模 | BSD-3-Clause；适合参考“防数据窥探”的验证设计 | https://github.com/skfolio/skfolio |
+| E41 | vectorbt | Python 向量化回测与参数扫描；向量化信号、组合回测、热力图与性能分析 | Apache-2.0 + Commons Clause（source-available，不得售卖其功能）；只借鉴方法，不拷代码 | https://github.com/polakowo/vectorbt |
+| E42 | TradingAgents | 多智能体投研框架；分析师/研究员/交易员/风控角色分工与辩论流程 | Apache-2.0；只借鉴研究流程与角色边界，不把 LLM 输出当事实或交易信号 | https://github.com/TauricResearch/TradingAgents |
+| E43 | ai-hedge-fund | 多角色 AI 投资研究示例；巴菲特/格雷厄姆等风格代理、组合决策演示 | MIT；仅作流程与教育示例，不拷贝其“AI 选股”结论或收益叙事 | https://github.com/virattt/ai-hedge-fund |
+| E44 | lightweight-charts | TradingView 开源图表库；轻量 K 线/面积图、交互与性能优化思路 | Apache-2.0，使用须保留 TradingView 署名声明；本站图表当前以自有 SVG/ECharts 方案为准 | https://github.com/tradingview/lightweight-charts |
+| E45 | yfinance | Yahoo Finance 非官方 Python 数据接口；快速原型与教学数据抓取 | Apache-2.0（代码）；Yahoo 数据条款限制再分发，不可用作公开站数据源或商业再分发 | https://github.com/ranaroussi/yfinance |
+| E46 | AKShare | 开源中文金融数据接口库；A 股/港股/宏观/另类数据接口索引 | MIT（代码）；各接口来自公开网页，数据许可与稳定性需逐项核对，不批量再分发 | https://github.com/akfamily/akshare |
+
 ## 使用规则
 
-- 需要最新数据或原始来源时，优先打开 D 组官方页面，再回到对话 AI 做整理。
+- 需要最新数据或原始来源时，优先打开 D 组官方页面，再回到对话 AI 做整理；E 组开源项目用于了解方法与工具生态，不在本站直接部署。
 - 涉及个人持仓、账户或机密材料时，按 `method/principles-and-boundaries.md` 与 T5 的隐私分级处理；不要上传到公共在线工具。
 - 任何登记条目都不构成投资建议、产品推荐或法律意见；机构采购与合规审查不可省略。
